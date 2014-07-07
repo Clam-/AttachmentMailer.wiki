@@ -1,1 +1,1 @@
-Welcome to the AttachmentMailer wiki!
+[[Help]]
