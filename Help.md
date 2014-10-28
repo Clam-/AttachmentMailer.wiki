@@ -3,7 +3,7 @@
 ## Process
 1. Open up the Excel spreadsheet that contains the user data you want to send the mail to
 * Select the rows you want to send to (You can use CTRL+Click to select non continuous lines.)  
---img here--
+![Spreadsheet selection](images/selectdata.png)
 * Add MailMerge documents in the "Merged Documents" section
   * Browse to the document
   * Click Yes in Word
