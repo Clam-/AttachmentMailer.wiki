@@ -1,4 +1,5 @@
 # AttachmentMailer Help
+[Errors](#Errors)
 ## Process
 1. Open up the Excel spreadsheet that contains the user data you want to send the mail to
 * Select the rows you want to send to
@@ -26,4 +27,6 @@
   * You will need to do this step multiple times as only a limited amount will be sent each click
 
 ## Errors
-TODO
+* The 'Microsoft.ACE.OLEDB.12.0' provider is not registered on the local machine.
+  * Please install http://www.microsoft.com/en-au/download/details.aspx?id=13255  
+Select "AccessDatabaseEngine.exe" and install.
