@@ -1,5 +1,5 @@
 # AttachmentMailer Help
-[Errors](#Errors)
+[Errors](#errors)
 ## Process
 1. Open up the Excel spreadsheet that contains the user data you want to send the mail to
 * Select the rows you want to send to
