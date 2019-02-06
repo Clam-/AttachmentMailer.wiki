@@ -33,3 +33,5 @@
 * The 'Microsoft.ACE.OLEDB.12.0' provider is not registered on the local machine.
   * Please install http://www.microsoft.com/en-au/download/details.aspx?id=13255  
 Select "AccessDatabaseEngine.exe" and install.
+* External table is not in the expected format:
+  * Try saving the mail merge spreadsheet as a different format
